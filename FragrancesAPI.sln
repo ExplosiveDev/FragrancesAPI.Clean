@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fragrances.API", "FragrancesAPI\Fragrances.API.csproj", "{791D1F41-641A-4832-A831-98E5F6CA97A9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fragrances.Core", "Fragrances.Core\Fragrances.Core.csproj", "{4D8081FB-3D20-4744-8008-39106DF149F0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fragrances.Persistence", "Fragrances.Persistence\Fragrances.Persistence.csproj", "{50FADFF3-3742-4604-A30D-3275C1AE3684}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fragrances.Application", "Fragrances.Application\Fragrances.Application.csproj", "{C2BF83EF-D72C-4ED4-BD22-DC842ED0F45B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fragrances.Infrastructure", "Fragrances.Infrastructure\Fragrances.Infrastructure.csproj", "{27F249C4-1D07-463A-842D-895356661AC9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{791D1F41-641A-4832-A831-98E5F6CA97A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{791D1F41-641A-4832-A831-98E5F6CA97A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{791D1F41-641A-4832-A831-98E5F6CA97A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{791D1F41-641A-4832-A831-98E5F6CA97A9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4D8081FB-3D20-4744-8008-39106DF149F0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4D8081FB-3D20-4744-8008-39106DF149F0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4D8081FB-3D20-4744-8008-39106DF149F0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4D8081FB-3D20-4744-8008-39106DF149F0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{50FADFF3-3742-4604-A30D-3275C1AE3684}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50FADFF3-3742-4604-A30D-3275C1AE3684}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50FADFF3-3742-4604-A30D-3275C1AE3684}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50FADFF3-3742-4604-A30D-3275C1AE3684}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C2BF83EF-D72C-4ED4-BD22-DC842ED0F45B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2BF83EF-D72C-4ED4-BD22-DC842ED0F45B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2BF83EF-D72C-4ED4-BD22-DC842ED0F45B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2BF83EF-D72C-4ED4-BD22-DC842ED0F45B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{27F249C4-1D07-463A-842D-895356661AC9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27F249C4-1D07-463A-842D-895356661AC9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27F249C4-1D07-463A-842D-895356661AC9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27F249C4-1D07-463A-842D-895356661AC9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8663632B-B243-4585-B987-196597EFA8E7}
+	EndGlobalSection
+EndGlobal
